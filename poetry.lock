@@ -172,19 +172,20 @@ cli = ["click (>=5.0)"]
 
 [[package]]
 name = "python-slugify"
-version = "8.0.4"
+version = "10.0.1"
 description = "A Python slugify application that also handles Unicode"
 optional = false
-python-versions = ">=3.7"
+python-versions = ">=3.10"
 files = [
-    {file = "python-slugify-8.0.4.tar.gz", hash = "sha256:59202371d1d05b54a9e7720c5e038f928f45daaffe41dd10822f3907b937c856"},
-    {file = "python_slugify-8.0.4-py2.py3-none-any.whl", hash = "sha256:276540b79961052b66b7d116620b36518847f52d5fd9e3a70164fc8c50faa6b8"},
+    {file = "python_slugify-10.0.1-py3-none-any.whl", hash = "sha256:2a6163ef8d3e0b2c9b7d5da446fdf52bfddcc330833ef9e1c69fd6813d65bfa7"},
+    {file = "python_slugify-10.0.1.tar.gz", hash = "sha256:b69543fb9bc065b751a7daf34936b3dcfb876627d45f75e20ff857ef5c25b6f3"},
 ]
 
 [package.dependencies]
 text-unidecode = ">=1.3"
 
 [package.extras]
+anyascii = ["anyascii (>=0.3.2)"]
 unidecode = ["Unidecode (>=1.1.1)"]
 
 [[package]]
@@ -273,4 +274,4 @@ zstd = ["zstandard (>=0.18.0)"]
 [metadata]
 lock-version = "2.0"
 python-versions = "^3.10"
-content-hash = "0c5fd7cdd07fa151573afea5766ad80bec66b846b8f65b47a43f307eedbcc40c"
+content-hash = "971e3f344ad2a5b02efe01c026153ee87f9d8b14f46deee084a359f012079e12"
